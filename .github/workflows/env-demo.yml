@@ -1,7 +1,7 @@
 name: envi
 on: push
 env:
-  APP_NAME: jounrney
+  APP_NAME: journey
 jobs:
   envi:
     runs-on: ubuntu-latest
