@@ -1,0 +1,16 @@
+name: envi
+on: push
+env:
+  APP_NAME: jounrney
+jobs:
+  envi:
+    runs-on: ubuntu-latest
+    env:
+      LOG_LEVEL: info
+    steps:
+      - name: job level
+        run: echo "$LOG_LEVEL"
+      - name: step level
+        env:
+          LOG_LEVEL: debug
+        run: echo "$LOG_LEVEL"
