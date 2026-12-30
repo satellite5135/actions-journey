@@ -1,8 +1,0 @@
-name: variables
-on: push
-jobs:
-  get-variables:
-    runs-on: ubuntu-latest
-    steps:
-      - name: get envi
-        run: echo "${{ vars.DEPLOY_REGION}}"
